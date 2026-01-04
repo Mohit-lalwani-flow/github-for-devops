@@ -1,0 +1,9 @@
+  git init
+  git add testing.py
+  git status
+  git rm --cached testing.py
+  git status
+  git history
+  git
+  git history
+  history
